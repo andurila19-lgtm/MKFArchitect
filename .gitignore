@@ -38,3 +38,6 @@ next-env.d.ts
 # IDE
 .vscode/
 .idea/
+
+# lockfile (let Vercel resolve platform-agnostic dependencies)
+package-lock.json
