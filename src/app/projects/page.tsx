@@ -34,17 +34,24 @@ export default function ProjectsPage() {
 
       <section className="pt-36 sm:pt-44 pb-12 bg-[#0B0C10] border-b border-white/10 relative">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 space-y-4">
-          <div className="flex items-center gap-2 text-xs font-mono text-[#60A5FA] uppercase tracking-[0.2em]">
-            <Link href="/" className="hover:text-white transition-colors">Beranda</Link>
-            <span className="text-stone-500">/</span>
-            <span className="text-stone-300">Portofolio</span>
+          <div className="flex flex-wrap items-center gap-3">
+            <div className="flex items-center gap-2 text-xs font-mono text-[#60A5FA] uppercase tracking-[0.2em]">
+              <Link href="/" className="hover:text-white transition-colors">Beranda</Link>
+              <span className="text-stone-500">/</span>
+              <span className="text-stone-300">Selected Projects</span>
+            </div>
+            <span className="px-2.5 py-0.5 bg-blue-500/10 border border-blue-500/30 text-[10px] font-mono text-[#60A5FA] uppercase tracking-wider font-semibold">
+              CONCEPT PREVIEW
+            </span>
           </div>
           <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-tight">
-            Selected Works &amp; <span className="italic text-[#60A5FA]">Realisasi Spasial.</span>
+            Portfolio · <span className="italic text-[#60A5FA]">Selected Projects</span>
           </h1>
-          <p className="text-base text-stone-300 font-light max-w-2xl leading-relaxed">
-            Eksplorasi dokumentasi karya arsitektur tropis, interior berkarakter,
-            dan restorasi bangunan yang telah kami wujudkan di Klaten dan sekitarnya.
+          <p className="text-sm sm:text-base text-stone-300 font-light max-w-2xl leading-relaxed">
+            Contoh struktur portfolio — dapat diganti dengan proyek asli MKF.
+          </p>
+          <p className="text-xs text-stone-400 font-light max-w-2xl leading-relaxed">
+            Konsep website dirancang untuk menampilkan layanan arsitektur, interior, dan konstruksi MKF dalam satu portfolio terpadu.
           </p>
         </div>
       </section>

@@ -9,7 +9,7 @@ const tenets = [
     number: "01",
     title: "Detail-Oriented Architecture",
     pullQuote: "Kami merancang dengan mempertimbangkan setiap milimeter.",
-    body: "Transisi antar material lantai, tali air dinding, kisi-kisi bayangan matahari tropis, hingga arah jatuhnya cahaya alami di pagi dan sore hari—tidak ada yang kami serahkan pada spekulasi tukang di lapangan.",
+    body: "Transisi antar material lantai, tali air dinding, kisi-kisi bayangan matahari tropis, hingga arah jatuhnya cahaya alami di pagi dan sore hari—direncanakan secara menyeluruh sejak tahap gambar kerja.",
     scope: [
       "Desain 3D mendalam hingga detail sambungan material",
       "Perhitungan sirkulasi udara alami iklim Jawa Tengah",
@@ -20,7 +20,7 @@ const tenets = [
     number: "02",
     title: "Integrated Architecture & Interior",
     pullQuote: "Fasad luar dan ruang dalam tidak pernah dirancang terpisah.",
-    body: "Sejak goresan pertama, furnitur tanam, warna dinding, dan struktur sudah direncanakan menyatu—sehingga tidak ada momen di mana eksterior dan interior saling bertentangan.",
+    body: "Konsep website dirancang untuk menampilkan layanan arsitektur, interior, dan konstruksi MKF dalam satu portfolio terpadu—memastikan harmoni estetika eksterior dan interior sejak goresan pertama.",
     scope: [
       "Estetika serasi tanpa sekat masif yang membatasi",
       "Custom furniture presisi sesuai modul ruang",
@@ -30,23 +30,23 @@ const tenets = [
   {
     number: "03",
     title: "Practical Construction Approach",
-    pullQuote: "Kami menolak desain utopis yang tidak realistis untuk dibangun.",
-    body: "Seluruh konsep arsitektur MKF selalu disertai perhitungan kekuatan struktur dan Rencana Anggaran Biaya (RAB) yang transparan—bukan sekadar rendering visual tanpa dasar teknis.",
+    pullQuote: "Kami mengutamakan desain yang fungsional dan realistis untuk dibangun.",
+    body: "Seluruh konsep arsitektur MKF disertai perhitungan kekuatan struktur dan Rencana Anggaran Biaya (RAB) yang transparan—bukan sekadar visualisasi rendering tanpa dasar teknis.",
     scope: [
-      "RAB itemized tanpa biaya tersembunyi",
-      "Pengawasan lapangan langsung oleh tim arsitek studio",
-      "Garansi pemeliharaan pasca serah terima fisik",
+      "RAB terperinci dan transparan",
+      "Koordinasi lapangan terpadu bersama tim arsitek studio",
+      "Pendampingan dan pengecekan mutu pasca serah terima fisik",
     ],
   },
   {
     number: "04",
     title: "Personalized Consultation",
-    pullQuote: "Setiap klien mendapatkan perhatian penuh dari lead architect.",
-    body: "Kami membatasi jumlah proyek aktif per kuartal untuk menjaga kualitas komunikasi. Diskusi berkala tatap muka di Klaten atau via online—bukan sekadar dialihkan ke drafter lepas tanpa konteks.",
+    pullQuote: "Setiap calon pemilik properti mendapatkan perhatian penuh dalam konsultasi.",
+    body: "Kami mengutamakan kualitas komunikasi yang mendalam. Diskusi berkala tatap muka di Klaten atau via online untuk memastikan kebutuhan ruang dan preferensi personal terakomodasi dengan baik.",
     scope: [
       "Diskusi rutin tatap muka atau virtual",
       "Keterbukaan terhadap revisi dan preferensi personal",
-      "Laporan perkembangan proyek mingguan",
+      "Laporan perkembangan bertahap",
     ],
   },
 ];

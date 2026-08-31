@@ -76,7 +76,7 @@ export const services: ServiceItem[] = [
       "Pelaksanaan Fisik Struktur, Arsitektur, MEP",
       "Laporan Progres Mingguan & Kurva S",
       "Quality Control Material di Lapangan",
-      "Garansi Pemeliharaan Pasca Serah Terima",
+      "Dukungan Masa Pemeliharaan Pasca Serah Terima",
       "Berita Acara Serah Terima (BAST) & As-Built Drawings",
     ],
     idealFor: "Klien yang menginginkan hasil 'One-Stop' tanpa repot mengkoordinasikan arsitek & tukang secara terpisah.",

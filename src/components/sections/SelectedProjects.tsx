@@ -30,14 +30,22 @@ export function SelectedProjects() {
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 space-y-16">
         {/* Section Header */}
         <div className="border-b border-white/10 pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
-          <div className="space-y-2 max-w-2xl">
-            <span className="text-xs font-mono tracking-[0.25em] uppercase text-[#60A5FA] font-semibold block">
-              [ 03 / PORTOFOLIO KARYA ]
-            </span>
+          <div className="space-y-3 max-w-2xl">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="text-xs font-mono tracking-[0.25em] uppercase text-[#60A5FA] font-semibold">
+                [ 03 / PORTFOLIO ]
+              </span>
+              <span className="px-2.5 py-0.5 bg-blue-500/10 border border-blue-500/30 text-[10px] font-mono text-[#60A5FA] uppercase tracking-wider font-semibold">
+                CONCEPT PREVIEW
+              </span>
+            </div>
             <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-tight">
               Selected Works &amp;{" "}
               <span className="italic text-stone-400">Realisasi Spasial.</span>
             </h2>
+            <p className="text-xs sm:text-sm text-stone-400 font-light italic">
+              Contoh struktur portfolio — dapat diganti dengan proyek asli MKF.
+            </p>
           </div>
 
           {/* Minimal Underline Filter Tabs */}
@@ -120,13 +128,13 @@ export function SelectedProjects() {
         {/* Bottom Dialogue */}
         <div className="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <p className="text-xs font-mono text-stone-400">
-            DOKUMENTASI FOTO DAN GAMBAR KERJA LENGKAP DAPAT DIAKSES DI HALAMAN STUDI KASUS.
+            [ CONCEPT PREVIEW ] CONTOH STRUKTUR PORTOFOLIO — DAPAT DIGANTI DENGAN DOKUMENTASI PROYEK ASLI MKF ARCHITECT.
           </p>
           <Link
             href="/projects"
             className="px-7 py-3.5 bg-white text-stone-950 hover:bg-stone-200 text-xs font-mono uppercase tracking-[0.2em] font-semibold transition-all flex items-center gap-2 shrink-0 shadow-lg"
           >
-            <span>Buka Semua Portofolio</span>
+            <span>Buka Selected Projects</span>
             <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>

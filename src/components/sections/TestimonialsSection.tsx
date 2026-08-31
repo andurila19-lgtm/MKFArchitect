@@ -10,14 +10,22 @@ export function TestimonialsSection() {
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 space-y-20">
         {/* Section Header */}
         <div className="border-b border-white/10 pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
-          <div className="space-y-2 max-w-2xl">
-            <span className="text-xs font-mono tracking-[0.25em] uppercase text-[#60A5FA] font-semibold block">
-              [ 07 / ULASAN KLIEN ]
-            </span>
+          <div className="space-y-3 max-w-2xl">
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="text-xs font-mono tracking-[0.25em] uppercase text-[#60A5FA] font-semibold">
+                [ 07 / ULASAN KLIEN ]
+              </span>
+              <span className="px-2.5 py-0.5 bg-blue-500/10 border border-blue-500/30 text-[10px] font-mono text-[#60A5FA] uppercase tracking-wider font-semibold">
+                CONCEPT PREVIEW
+              </span>
+            </div>
             <h2 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-tight">
               Dipercaya Pemilik{" "}
               <span className="italic text-stone-400">Hunian &amp; Properti.</span>
             </h2>
+            <p className="text-xs sm:text-sm text-stone-400 font-light italic">
+              Contoh struktur etalase ulasan — siap disesuaikan dengan testimoni dari 125+ Google Reviews MKF.
+            </p>
           </div>
           <div className="text-right space-y-1">
             <div className="flex items-center justify-end gap-1.5 text-[#60A5FA]">
@@ -26,7 +34,7 @@ export function TestimonialsSection() {
               ))}
               <span className="font-serif text-3xl text-white ml-2 font-light">5.0</span>
             </div>
-            <span className="text-[10px] font-mono tracking-widest text-stone-400 uppercase block">
+            <span className="text-[10px] font-mono tracking-widest text-stone-300 uppercase block font-semibold">
               GOOGLE REVIEWS · 125+ ULASAN TERVERIFIKASI
             </span>
           </div>

@@ -9,13 +9,13 @@ export function AboutStudio() {
   const commitments = [
     {
       number: "01",
-      title: "Arsitek Berlisensi & Legalitas PBG",
-      desc: "Setiap lembar gambar kerja dipimpin arsitek bersertifikat resmi, menjamin kepatuhan sempadan, keselamatan struktur, dan kemudahan izin PBG/IMB di Jawa Tengah.",
+      title: "Perancangan Spasial & Panduan PBG",
+      desc: "Penyusunan gambar kerja teknis yang terarah, memperhatikan sempadan tapak, kenyamanan struktur, dan kesiapan berkas perizinan PBG/IMB di wilayah Jawa Tengah.",
     },
     {
       number: "02",
       title: "Riset Spasial & Kebiasaan Personal",
-      desc: "Kami menolak denah massal. Tata ruang dirancang dari wawancara mendalam mengenai ritme hidup keluarga, privasi antar ruang, dan fleksibilitas jangka panjang.",
+      desc: "Tata ruang dirancang dari pemahaman alur aktivitas keluarga, zonasi privasi, dan fleksibilitas fungsi ruang dalam jangka panjang.",
     },
     {
       number: "03",
@@ -24,8 +24,8 @@ export function AboutStudio() {
     },
     {
       number: "04",
-      title: "Design & Build Terpadu Satu Pintu",
-      desc: "Pengawasan fisik langsung oleh tim arsitek studio memastikan materialitas batu alam, kayu jati, dan presisi konstruksi terbangun 100% sesuai gambar DED.",
+      title: "Integrated Architecture & Interior",
+      desc: "Konsep website dan alur kerja studio dirancang untuk menampilkan serta menyatukan layanan arsitektur, interior, dan konstruksi MKF dalam satu portfolio terpadu.",
     },
   ];
 

@@ -26,20 +26,28 @@ export default async function SingleProjectPage({ params }: ProjectPageProps) {
 
       <section className="pt-36 sm:pt-44 pb-12 bg-[#0B0C10] border-b border-white/10 relative">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 space-y-6">
-          <div className="flex items-center gap-2 text-xs font-mono text-[#60A5FA] uppercase tracking-[0.2em]">
-            <Link href="/" className="hover:text-white transition-colors">Beranda</Link>
-            <span className="text-stone-500">/</span>
-            <Link href="/projects" className="hover:text-white transition-colors">Portofolio</Link>
-            <span className="text-stone-500">/</span>
-            <span className="text-stone-300 truncate">{project.title}</span>
+          <div className="flex flex-wrap items-center gap-3">
+            <div className="flex items-center gap-2 text-xs font-mono text-[#60A5FA] uppercase tracking-[0.2em]">
+              <Link href="/" className="hover:text-white transition-colors">Beranda</Link>
+              <span className="text-stone-500">/</span>
+              <Link href="/projects" className="hover:text-white transition-colors">Selected Projects</Link>
+              <span className="text-stone-500">/</span>
+              <span className="text-stone-300 truncate">{project.title}</span>
+            </div>
+            <span className="px-2.5 py-0.5 bg-blue-500/10 border border-blue-500/30 text-[10px] font-mono text-[#60A5FA] uppercase tracking-wider font-semibold">
+              CONCEPT PREVIEW
+            </span>
           </div>
 
           <div className="space-y-3">
-            <div className="flex items-center gap-3">
+            <div className="flex flex-wrap items-center gap-3">
               <span className="px-3.5 py-1 bg-white/5 border border-white/15 text-xs font-mono text-[#60A5FA] uppercase font-bold">{project.category}</span>
-              <span className="text-xs font-mono text-stone-400">PROYEK {project.year} · {project.location}</span>
+              <span className="text-xs font-mono text-stone-400">Contoh Struktur Proyek · {project.location}</span>
             </div>
             <h1 className="font-serif text-3xl sm:text-5xl lg:text-6xl font-light text-white tracking-tight leading-tight">{project.title}</h1>
+            <p className="text-xs font-mono text-stone-400 italic">
+              [ CONCEPT PREVIEW: Contoh struktur portfolio — dapat diganti dengan data &amp; foto proyek asli MKF. ]
+            </p>
             <p className="text-base sm:text-xl text-stone-300 italic max-w-3xl">&ldquo;{project.tagline}&rdquo;</p>
           </div>
 

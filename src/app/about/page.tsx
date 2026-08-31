@@ -9,13 +9,13 @@ export default function AboutPage() {
   const pillars = [
     {
       number: "01",
-      title: "Arsitek Berlisensi & Legalitas PBG",
-      desc: "Setiap perencanaan dipimpin oleh arsitek berlisensi resmi, menjamin kepatuhan regulasi sempadan, keselamatan struktur, dan kelancaran perizinan PBG/IMB di Jawa Tengah.",
+      title: "Perancangan Spasial & Panduan PBG",
+      desc: "Penyusunan gambar kerja teknis yang terarah, memperhatikan regulasi sempadan, kenyamanan struktur, dan kesiapan izin PBG/IMB di Jawa Tengah.",
     },
     {
       number: "02",
       title: "Riset Spasial & Kebiasaan Personal",
-      desc: "Kami menolak template massal. Denah ruang ditata berdasarkan studi mendalam mengenai alur aktivitas keluarga, zonasi privasi, dan orientasi interaksi ruang.",
+      desc: "Denah ruang ditata berdasarkan studi alur aktivitas keluarga, zonasi privasi, dan orientasi interaksi ruang yang fleksibel.",
     },
     {
       number: "03",
@@ -24,8 +24,8 @@ export default function AboutPage() {
     },
     {
       number: "04",
-      title: "Design & Build Terpadu Satu Pintu",
-      desc: "Pengawasan fisik langsung di lapangan oleh tim perancang memastikan materialitas batu alam, kayu jati, dan struktur beton berdiri persis sesuai gambar DED.",
+      title: "Integrated Architecture & Interior",
+      desc: "Konsep website dirancang untuk menampilkan layanan arsitektur, interior, dan konstruksi MKF dalam satu portfolio terpadu.",
     },
   ];
 

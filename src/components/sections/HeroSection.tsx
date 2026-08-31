@@ -118,44 +118,44 @@ export function HeroSection() {
       <div className="relative z-10 border-t border-white/15 bg-black/60 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 py-6">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-6 md:gap-8 items-center">
-            {/* Stat 1 */}
-            <div className="border-l border-white/20 pl-4 space-y-0.5">
-              <span className="font-serif text-2xl sm:text-3xl text-white font-light block">
-                150+
-              </span>
-              <span className="text-[11px] font-mono text-stone-400 uppercase tracking-wider block">
-                Proyek Arsitektur &amp; Bangun
-              </span>
-            </div>
-
-            {/* Stat 2 */}
-            <div className="border-l border-white/20 pl-4 space-y-0.5">
-              <span className="font-serif text-2xl sm:text-3xl text-white font-light block">
-                100%
-              </span>
-              <span className="text-[11px] font-mono text-stone-400 uppercase tracking-wider block">
-                Presisi DED &amp; Legalitas PBG
-              </span>
-            </div>
-
-            {/* Stat 3 */}
+            {/* Stat 1: Authentic Google Reviews */}
             <div className="border-l border-white/20 pl-4 space-y-0.5">
               <div className="flex items-center gap-1.5 text-[#60A5FA]">
                 <span className="font-serif text-2xl sm:text-3xl text-white font-light">
-                  5.0
+                  125+
                 </span>
                 <Star className="w-4 h-4 fill-[#60A5FA]" />
               </div>
               <span className="text-[11px] font-mono text-stone-400 uppercase tracking-wider block">
-                125+ Ulasan Google Klien
+                Google Reviews (5.0 ★)
               </span>
             </div>
 
-            {/* Active Slide Indicator */}
+            {/* Stat 2: Integrated Disciplines */}
+            <div className="border-l border-white/20 pl-4 space-y-0.5">
+              <span className="font-serif text-lg sm:text-xl text-white font-light block leading-tight">
+                Integrated Practice
+              </span>
+              <span className="text-[11px] font-mono text-stone-400 uppercase tracking-wider block">
+                Arsitektur · Interior · Konstruksi
+              </span>
+            </div>
+
+            {/* Stat 3: Regional Coverage */}
+            <div className="border-l border-white/20 pl-4 space-y-0.5">
+              <span className="font-serif text-lg sm:text-xl text-white font-light block leading-tight">
+                Klaten &amp; Solo Raya
+              </span>
+              <span className="text-[11px] font-mono text-stone-400 uppercase tracking-wider block">
+                Cakupan Wilayah Jawa Tengah
+              </span>
+            </div>
+
+            {/* Active Slide Indicator with Concept Preview badge */}
             <div className="flex items-center justify-between md:justify-end gap-4 border-t md:border-t-0 md:border-l border-white/20 pt-4 md:pt-0 md:pl-4">
               <div className="text-right">
-                <span className="text-[10px] font-mono uppercase text-stone-400 block">
-                  PROYEK DITAMPILKAN
+                <span className="text-[9px] font-mono uppercase text-[#60A5FA] font-bold block">
+                  CONCEPT PREVIEW
                 </span>
                 <span className="text-xs text-white font-medium block truncate max-w-[150px]">
                   {heroSlides[activeSlide].title}

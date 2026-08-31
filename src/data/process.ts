@@ -76,13 +76,13 @@ export const processSteps: ProcessStep[] = [
     name: "Completion & Handover",
     subtitle: "Defect inspection, deep cleaning, and project handover.",
     description:
-      "Proses finalisasi meliputi inspeksi bersama (joint inspection/checklist defect), pengujian seluruh fungsi kelistrikan & instalasi air, pembersihan menyeluruh, serta serah terima kunci beserta garansi pemeliharaan.",
+      "Proses finalisasi meliputi inspeksi bersama (joint inspection/checklist defect), pengujian seluruh fungsi kelistrikan & instalasi air, pembersihan menyeluruh, serta serah terima kunci dan pendampingan masa pemeliharaan.",
     activities: [
       "Walkthrough inspeksi detail bersama pemilik",
       "Penyelesaian checklist minor & deep cleaning",
-      "Penyerahan Berita Acara Serah Terima (BAST), kunci, & kartu garansi",
+      "Penyerahan Berita Acara Serah Terima (BAST) & kunci",
     ],
-    keyOutcome: "Hunian impian siap huni dengan rasa tenang dan jaminan purna-jual.",
+    keyOutcome: "Hunian impian siap huni dengan dokumentasi lengkap dan pendampingan studio.",
     clientRole: "Menikmati ruang baru yang dirancang khusus untuk kenyamanan Anda.",
   },
 ];
