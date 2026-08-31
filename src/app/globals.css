@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #08090C;
+  --fg: #F4F4F6;
+  --dim: #94A3B8;
+  --mkf-blue: #3B82F6;
+  --mkf-red: #DC2626;
+  --bdr: rgba(255, 255, 255, 0.1);
+}
+
+html {
+  background-color: #08090C;
+  color: #F4F4F6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--font-jakarta), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #08090C;
+  color: #F4F4F6;
+  overflow-x: hidden;
+  selection-background-color: #3B82F6;
+  selection-color: #FFFFFF;
+}
+
+::selection {
+  background-color: #3B82F6;
+  color: #FFFFFF;
+}
+
+/* Custom comfortable scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #08090C;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272A;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6;
+}
+
+/* Typography styles */
+.font-serif {
+  font-family: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+}
+
+.font-editorial {
+  font-family: var(--font-cinzel), "Cinzel", Georgia, serif;
+}
